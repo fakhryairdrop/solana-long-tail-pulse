@@ -5,11 +5,13 @@ A live analytics dashboard for the Superteam Earn **Long Tail: Analytics, Data &
 **The insight:** price lists don't tell you where attention is rotating. This dashboard groups Solana-ecosystem assets into narratives (DeFi, liquid staking, AI, DePIN, memecoins, payments/RWA), shows each narrative's share of tracked market cap and its cap-weighted 24h momentum, and joins that with live Solana network health — so a reader can see *which story is winning and whether the chain is keeping up*, then copy an auto-written market note for X or a newsletter.
 
 ## Live demo
-<!-- Replace after deploying: https://<username>.github.io/solana-long-tail-pulse/ -->
+**Live app:** https://fakhryairdrop.github.io/solana-long-tail-pulse/
+
+**Demo video (72s):** https://x.com/0xHumanID/status/2131279455419236560
 
 ## Run it (30 seconds, no keys, no build)
 ```bash
-git clone <this-repo>
+git clone https://github.com/fakhryairdrop/solana-long-tail-pulse.git
 cd solana-long-tail-pulse
 python3 -m http.server 8000
 # open http://localhost:8000
@@ -47,13 +49,12 @@ app.js      – CoinGecko fetch + cache + sample fallback,
 No framework, no build step, no backend — a judge can run it from this README.
 
 ## Screenshots
-<!-- Add 2–4 screenshots/GIFs before submitting: -->
-1. `assets/screenshot-overview.png` — KPI cards + narrative rotation bars
-2. `assets/screenshot-movers.png` — top movers table with vol/mcap
-3. `assets/screenshot-chain.png` — Solana network health panel + auto-written note
+![Dashboard overview](assets/screenshot-overview.png)
+
+![Full dashboard](assets/screenshot-full.png)
 
 ## Built during the hackathon
 Built from scratch during the Long Tail hackathon (December 2026) for this track.
 
 ## Demo video
-See `DEMO-SCRIPT.md` for the 3-minute script.
+Watch the 72-second demo: https://x.com/0xHumanID/status/2131279455419236560 (`DEMO-SCRIPT.md` has the narration script).

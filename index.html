@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Long Tail Pulse — Narrative Rotation & Network Health</title>
+<meta name="description" content="Live analytics dashboard: Solana ecosystem narrative rotation from CoinGecko data, joined with Solana on-chain network health.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Solana Long Tail Pulse</h1>
+    <p class="sub">Which Solana narratives are gaining share — and is the network keeping up?</p>
+  </div>
+  <div class="status"><span id="data-badge" class="badge">loading…</span><button id="refresh">Refresh</button></div>
+</header>
+
+<section class="cards" id="kpis"></section>
+
+<main>
+  <section class="panel">
+    <h2>Narrative rotation <span class="hint">Solana ecosystem, share of tracked market cap</span></h2>
+    <div id="narratives"></div>
+    <p class="note" id="narrative-note"></p>
+  </section>
+
+  <section class="panel">
+    <h2>Top movers (24h) <span class="hint">Solana ecosystem by market cap</span></h2>
+    <table><thead><tr><th>#</th><th>Asset</th><th>Price</th><th>24h</th><th>7d</th><th>Market cap</th><th>Volume 24h</th><th>Vol/MCap</th></tr></thead>
+    <tbody id="movers"></tbody></table>
+  </section>
+
+  <section class="panel">
+    <h2>Solana network health <span class="hint">live from public Solana RPC, read-only</span></h2>
+    <div class="cards inner" id="chain"></div>
+    <p class="note" id="chain-note"></p>
+  </section>
+
+  <section class="panel">
+    <h2>Auto-written market note</h2>
+    <p id="market-note" class="market-note">Generating from live data…</p>
+    <button id="copy-note">Copy note for X / newsletter</button>
+  </section>
+</main>
+
+<footer>
+  <p>Market data by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko API</a> · On-chain data via public Solana RPC · Built for the Superteam Earn “Long Tail” track. Not financial advice.</p>
+  <p id="updated"></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
